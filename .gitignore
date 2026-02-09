@@ -1,0 +1,4 @@
+reality-info.txt
+*.key
+*.pem
+.env
